@@ -1,7 +1,7 @@
 # Welcome to the project12 wiki!
 
 ## Software development
-### MCU firmware
+[mcuFirmware](https://github.com/behzadZedsen/project12/wiki/mcu_firmware)
 ### User interface PC software
 
 ## Hardware development
